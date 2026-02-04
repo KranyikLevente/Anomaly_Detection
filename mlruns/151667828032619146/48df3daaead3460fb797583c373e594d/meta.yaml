@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/48df3daaead3460fb797583c373e594d/artifacts
+end_time: 1769368469169
+entry_point_name: ''
+experiment_id: '151667828032619146'
+lifecycle_stage: active
+run_id: 48df3daaead3460fb797583c373e594d
+run_name: crawling-squid-263
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769368107658
+status: 3
+tags: []
+user_id: krany

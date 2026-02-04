@@ -1,0 +1,20 @@
+# Python cache (szemét)
+__pycache__/
+*.py[cod]
+
+# Környezet
+venv/
+.env
+
+# Nagy adatfájlok (a GitHub ingyenes limitje 100MB!)
+data/
+*.npy
+*.h5
+*.keras
+
+# IDE beállítások
+.vscode/
+.idea/
+
+# OS fájlok
+.DS_Store

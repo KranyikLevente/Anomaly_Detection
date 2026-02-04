@@ -1,0 +1,20 @@
+artifact_path: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/models/m-fd67ba2268664186b922ba7bdf7836ae/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.11.13
+mlflow_version: 3.4.0
+model_id: m-fd67ba2268664186b922ba7bdf7836ae
+model_size_bytes: 4276204
+model_uuid: m-fd67ba2268664186b922ba7bdf7836ae
+prompts: null
+run_id: 00d6ef670aa1402592cf053e11837ddf
+utc_time_created: '2026-01-25 17:03:43.552807'

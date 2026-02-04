@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/c4d2a2a25d594fcea55760d027cd013b/artifacts
+end_time: 1769358577122
+entry_point_name: ''
+experiment_id: '151667828032619146'
+lifecycle_stage: active
+run_id: c4d2a2a25d594fcea55760d027cd013b
+run_name: rogue-bee-291
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769358398973
+status: 3
+tags: []
+user_id: krany

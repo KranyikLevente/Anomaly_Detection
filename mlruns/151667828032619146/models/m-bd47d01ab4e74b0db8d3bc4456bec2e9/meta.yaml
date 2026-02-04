@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/models/m-bd47d01ab4e74b0db8d3bc4456bec2e9/artifacts
+creation_timestamp: 1769381372044
+experiment_id: '151667828032619146'
+last_updated_timestamp: 1769381384872
+model_id: m-bd47d01ab4e74b0db8d3bc4456bec2e9
+model_type: null
+name: model
+source_run_id: 32dfdbe48b8c466eb15df60f32a4d1c5
+status: 2
+status_message: null

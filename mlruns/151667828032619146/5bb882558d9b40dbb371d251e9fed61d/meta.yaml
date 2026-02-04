@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/5bb882558d9b40dbb371d251e9fed61d/artifacts
+end_time: 1769340573615
+entry_point_name: ''
+experiment_id: '151667828032619146'
+lifecycle_stage: active
+run_id: 5bb882558d9b40dbb371d251e9fed61d
+run_name: bold-sloth-33
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769340473856
+status: 3
+tags: []
+user_id: krany

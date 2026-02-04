@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/62b8438a02fd44d098460210545d6285/artifacts
+end_time: 1769180068543
+entry_point_name: ''
+experiment_id: '151667828032619146'
+lifecycle_stage: active
+run_id: 62b8438a02fd44d098460210545d6285
+run_name: treasured-stag-35
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769179983424
+status: 3
+tags: []
+user_id: krany

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/krany/Documents/Unsupervised%20Image%20Anomaly%20Detection%20Using%20Convolutional%20Autoencoders%20with%20Attention/mlruns/151667828032619146/f27b414bbea544cabf5e1504bad4df88/artifacts
+end_time: 1769341055449
+entry_point_name: ''
+experiment_id: '151667828032619146'
+lifecycle_stage: active
+run_id: f27b414bbea544cabf5e1504bad4df88
+run_name: indecisive-crow-476
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769340919647
+status: 3
+tags: []
+user_id: krany

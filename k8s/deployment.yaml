@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: anomaly-detector-deployment
+  labels:
+    app: anomaly-detector
+spec:
+  # In a production environment, we would increase replicas for high availability
+  replicas: 1
+  selector:
+    matchLabels:
+      app: anomaly-detector
+  template:
+    metadata:
+      labels:
+        app: anomaly-detector
+    spec:
+      containers:
+      - name: anomaly-detector
+        image: anomaly-detector:v1
+        # Use local image registry (do not pull from Docker Hub)
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8000
+        # Resource constraints to ensure stability
+        resources:
+          limits:
+            memory: "512Mi"
+            cpu: "500m"

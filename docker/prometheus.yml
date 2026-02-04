@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s # 5 másodpercenként kérdezze le az adatokat
+
+scrape_configs:
+  - job_name: 'anomaly-detection-api'
+    static_configs:
+      - targets: ['api_service:8000'] # FONTOS: Itt a Docker service nevét használjuk!

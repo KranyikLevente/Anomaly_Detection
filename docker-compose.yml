@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  # -----------------------------
+  # CORE INFERENCE SERVICE (API)
+  # -----------------------------
+  api_service:
+    build:
+      context: .
+      # Using the specific inference Dockerfile
+      dockerfile: docker/Dockerfile.infer
+    container_name: anomaly-detector-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount source code for hot-reloading during development
+      - .:/app
+    restart: always
+
+  # -----------------------------
+  # METRICS COLLECTION (Prometheus)
+  # -----------------------------
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: prometheus
+    volumes:
+      # Mount configuration file
+      - ./docker/prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9090:9090"
+    depends_on:
+      - api_service
+
+  # -----------------------------
+  # VISUALIZATION (Grafana)
+  # -----------------------------
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+    environment:
+      # Default admin credentials for initial setup
+      - GF_SECURITY_ADMIN_PASSWORD=admin
